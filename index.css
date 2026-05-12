@@ -1,0 +1,50 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+ .mainBody{
+    background-color: #FDF9EE;
+ }
+
+header{
+    width: 90%;
+    height: 80px;
+    background-color: #FDF9EE
+    
+}
+
+header h1{
+    font-family:"Katari";
+}
+
+.fs-16{
+    font-size: 16px;
+}
+
+.fs-18{
+    font-size: 18px;
+}
+
+main h1{
+    color: #677E53;
+}
+
+.w-35{
+    width: 35%;
+}
+
+.banner{
+    background-color: #C4B494;
+    height: 500px;
+}
+
+.banner img{
+    border-top-right-radius: 250px;
+    border-bottom-right-radius:250px;
+}
+
+footer{
+    background-color: #677E53;
+}
